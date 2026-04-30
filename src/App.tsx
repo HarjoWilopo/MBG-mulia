@@ -80,7 +80,7 @@ export default function App() {
       <section className="container" id="join">
         <div className="row">
           <div className="column">
-            <h3>Menjadi Bagian dari Kerasulan</h3>
+            <h3>Jadilah Bagian dari Kerasulan</h3>
             <p>
               Tugas utama seorang Rosul MBG adalah menyampaikan pesan-pesan baik tentang MBG serta membantu menghalau berita negatif yang menjelekkan MBG maupun BGN.
             </p>
